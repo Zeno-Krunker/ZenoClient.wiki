@@ -1,6 +1,8 @@
 # Zeno Plugins
 Zeno Plugins are NodeJS based scripts which can be used to provide optional features for users. Zeno Client has a user-friendly plugin management system to make it easy for the end user to install and manage plugins. Its as easy as loading a mod!
 
+Note : If You want to Develop Plugin For Zeno Client, Refer to : https://github.com/Zeno-Krunker/ZenoClient/wiki/PluginsDev
+
 Plugin updates are automatically installed whenever available when the client is started.
 
 # The Plugin Browser
